@@ -1,6 +1,6 @@
-# MD ADIL AHMAD - IT Trainer & Junior MIS Executive
+# MD ADIL - IT Trainer & Junior MIS Executive
 
-👋 Hello! I'm **MD ADIL AHMAD**, currently working as an **IT Trainer with Junior MIS Executive** at *Dream Weavers Edutrack Ltd* in Khunti, Jharkhand. With hands-on operational experience in data tracking, Management Information Systems (MIS), and tech training, I am actively upskilling in Data Analytics to transition into building advanced visual reporting frameworks.
+👋 Hello! I'm **MD ADIL**, currently working as an **IT Trainer with Junior MIS Executive** at *Dream Weavers Edutrack Ltd* in Khunti, Jharkhand. With hands-on operational experience in data tracking, Management Information Systems (MIS), and tech training, I am actively upskilling in Data Analytics to transition into building advanced visual reporting frameworks.
 
 ---
 
