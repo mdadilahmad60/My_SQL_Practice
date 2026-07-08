@@ -1,85 +1,82 @@
-# Hi, I'm MD ADIL AHMAD 🚀
-**Junior MIS Executive | Aspiring Data Analyst**  
+# MD ADIL AHMAD - IT Trainer & Junior MIS Executive
 
-Welcome to my GitHub repository! I am currently working as a Junior MIS Executive at *Dream Weavers Edutrack Ltd*, where I handle day-to-day data entry, tracking, and basic reporting workflows. 
-
-To upgrade my skills and transition into a full-fledged Data Analyst role, I am currently pursuing a professional certification in Data Analytics from **PW Skills (Ranchi Centre)**.
+👋 Hello! I'm **MD ADIL AHMAD**, currently working as an **IT Trainer with Junior MIS Executive** at *Dream Weavers Edutrack Ltd* in Khunti, Jharkhand. With hands-on operational experience in data tracking, Management Information Systems (MIS), and tech training, I am actively upskilling in Data Analytics to transition into building advanced visual reporting frameworks.
 
 ---
 
-## 💼 Current Work & Operations
-* **Role:** Junior MIS Executive (Dream Weavers Edutrack Ltd).
-* **Responsibilities:** Maintaining operational data sheets, checking data integrity, and assisting in daily Excel report updates.
+## 🚀 Skills and Expertise
+
+### 🖥️ IT Training & Operations (Current Role)
+* **MIS Management:** Maintaining master student/candidate records, data tracking, ensuring high data integrity.
+* **Technical Training:** Directing operational tech workshops focusing on Microsoft Office workflows and digital literacy.
+* **Design & Support:** Graphic creation via Canva, basic troubleshooting, and candidate mobilization operations.
+
+### 📊 Data Analytics & Reporting (Actively Upskilling)
+* **Data Visualization:** Microsoft Power BI, Interactive KPI Tracking, Custom Graph Design.
+* **Spreadsheet Optimization:** Microsoft Excel (Advanced Pivot Tables, VLOOKUP/HLOOKUP, Dynamic Slicers, Data Cleaning).
+* **Database Management:** SQL Fundamentals (MySQL Queries, Joins, Aggregations, Complex Data Filtering).
 
 ---
 
-## 🛠️ Technical Skills Covered So Far
-* **Microsoft Excel:** Intermediate to Advanced functions, pivot tables, data cleaning, and conditional formatting.
-* **MySQL:** Creating databases/tables, data filtering, and combining relational tables using `INNER`, `LEFT`, `RIGHT`, and `FULL JOINS`.
-* **In-Progress Learning (PW Skills):** Power BI, Tableau, Python, and Analytical Aptitude.
+## 💼 Experience
+
+### IT Trainer & Junior MIS Executive
+* **Dream Weavers Edutrack Ltd (DDUKK, Khunti, Jharkhand)** | *Nov 2022 – Present*
+* Maintaining master Management Information Systems (MIS) repositories to ensure quick, accurate executive data retrieval.
+* Leading technical training paths detailing computer hardware/software workflows and the Microsoft Office suite.
+* Directing field engagement, local candidate coordination, and outreach mobilization programs.
+
+### Fundamental Computer Teacher
+* **Gateway of Computer Classes (Lohardaga)** | *Mar 2021 – Nov 2022*
+* Delivered instructional technical training paths detailing structural workflow tools inside the MS Office ecosystem.
+* Assisted program students with core application runtime operations and computer troubleshooting.
 
 ---
 
-## 📈 My Career Goal
-* 🟩 Master Excel Reporting & Layouts
-* 🟩 Master Core SQL Concepts & Joins
-* 🟩 Learn Power BI & Dashboard Automation
-* 🟩 Transition from a Junior MIS role to a Professional Data Analyst position
+## 📚 Education & Training
 
-This repository tracks my journey, practice scripts, and projects as I grow from MIS operations into Data Analytics!
-
----
----
-
-# 🚗 Featured Project: CarDekho Real Dataset Analysis (SQL)
-
-This specific project focuses on converting transactional sales data into actionable business intelligence using structured database schemas and advanced SQL queries based on a real-world dataset comprising **15,411 rows** of historical car records.
-
-### 📁 Repository Assets
-* **`cardekho_analysis_project.sql`**: The production-ready SQL script containing full tables setup, indexing, and core analytical queries.
-* **`cardekho_dataset (1).csv`**: The raw operational input file containing source vehicle records.
+* **B.A. in English Hons (Appearing)**
+  * Doranda College Ranchi, Ranchi University
+* **ADCA+ Certification**
+  * E-MAX Board of Computer Education (Advanced Computer Operations, MS Office, Photoshop, HTML, Tally ERP 9)
 
 ---
 
-### 📊 Advanced SQL Use Cases Implemented
+## 🌟 Learning Projects (Data Analytics Case Studies)
 
-The primary goal of this script is to replace traditional desktop spreadsheet computation (like Excel Pivot Tables and VLOOKUP) with scalable database querying logic:
+### Global Superstore Sales Analysis Dashboard
+* Designed an interactive sales performance dashboard in **Microsoft Excel** as part of training coursework.
+* Cleaned and structured flat raw sales files, processing data anomalies using text and conditional functions.
+* Implemented Advanced Pivot Tables and interactive **Slicers** to dynamically visualize revenue trends, product metrics, and regional performance.
 
-#### 1. Brand-Wise Sales Summary (Excel Pivot Table Replica)
-* **Excel Equivalent:** Row Labels = `brand`, Values = `Count`, `Average Price`, `Max Price`, `Min Price`.
-```sql
-SELECT 
-    brand,
-    COUNT(*) AS Total_Cars_Available,
-    AVG(selling_price) AS Average_Selling_Price,
-    MAX(selling_price) AS Most_Expensive_Car,
-    MIN(selling_price) AS Cheapest_Car
-FROM car_records
-GROUP BY brand
-ORDER BY Total_Cars_Available DESC;
-2. Premium Segment Filtering (HAVING Clause Metrics)
-Filters specific automotive manufacturers where market data shows the average transaction price exceeds 10 Lakhs (1,000,000 INR).
+### CarDekho Real Dataset Analysis
+* Performed Exploratory Data Analysis (EDA) on an automotive inventory dataset of **15,411 rows** using MySQL.
+* Built analytical queries utilizing multi-level `HAVING` segments, grouping mechanisms, and nested subqueries to extract structured pricing flags.
 
-SQL
-SELECT 
-    brand,
-    COUNT(*) AS Number_of_Models,
-    AVG(selling_price) AS Avg_Price
-FROM car_records
-GROUP BY brand
-HAVING Avg_Price > 1000000
-ORDER BY Avg_Price DESC;
-3. Relational Joins & Master Mapping (Advanced VLOOKUP Replacement)
-Excel Equivalent: =VLOOKUP(C2, 'Lookup Sheet'!A:B, 2, FALSE)
+### Olympic Insights Dashboard
+* Engineered a multi-page operational report tracking over **120 years of Olympic history** using Power BI.
+* Extracted and structured multi-source relational source files (`athletes.csv` and `noc_regions.csv`) through Power Query.
 
-SQL
-SELECT 
-    c.car_name,
-    c.brand,
-    l.origin_country,
-    c.selling_price,
-    c.fuel_type
-FROM car_records c
-INNER JOIN brand_country_lookup l ON c.brand = l.brand
-WHERE c.selling_price > 500000
-LIMIT 100;
+---
+
+## 📜 Certifications & Learning
+
+* **Data Analytics Professional Program (Pursuing):** Ongoing comprehensive training in Advanced Excel, SQL, Statistics, and Business Reporting.
+* **ADCA+ (E-MAX Board):** Core computer operations, MS Office, Photoshop, HTML, Tally ERP 9 with GST.
+* **CCE (Call Centre Executive):** Professional communication and operational service workflow certified by Vikas Bharti Bishunpur.
+
+---
+
+## 🌐 Coding Profiles
+
+* **LeetCode:** Solving fundamental algorithmic problems to enhance analytical and logic-building skills.
+* **HackerRank:** Actively solving challenges in Problem Solving and SQL domains.
+
+---
+
+## 📬 Let's Connect
+
+* 📱 **Mobile:** +91 9122459605
+* 🔗 **LinkedIn:** [MD ADIL AHMAD](https://www.linkedin.com/in/md-adil-348837185?trk=contact-info)
+* 📧 **Email:** mdadilahmad8@gmail.com
+* 📍 **Location:** Bangla Road Lohardaga, Jharkhand, India
